@@ -3,7 +3,7 @@ package Annotation;
 public class Sampleclass {
 	
 	
-	@MyAnnotation1(name="Ram",value=23)
+	@MyAnnotation1(23)
 	void mymethod(String name,int value)
 	{
 		

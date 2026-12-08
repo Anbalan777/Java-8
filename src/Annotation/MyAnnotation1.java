@@ -9,7 +9,7 @@ import java.lang.annotation.Target;
 @Target(ElementType.METHOD)
 public @interface MyAnnotation1 {
 	
-		String name();
+//		String name();
 		int value();
 	
 }
