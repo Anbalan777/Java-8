@@ -1,5 +1,12 @@
 package Annotation;
 
-public interface Myannotation {
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+
+@Retention(RetentionPolicy.RUNTIME)
+
+public @interface Myannotation {
+	String name();
+	int age();
 
 }
