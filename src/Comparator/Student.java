@@ -2,7 +2,7 @@ package Comparator;
 
 import java.util.*;
 
-public class Student {
+public class Student  {
 	
 	String name;
 	int age;
@@ -17,14 +17,7 @@ public class Student {
 	public static void main(String[] args)
 	{
 		List <Student> list= new ArrayList<>();
-		Comparator<Student> com= new Comparator<Student>() {
-			public int compare(Student s1,Student s2)
-			{
-				if(s1.age<s2.age) return -1;
-				return 1;
-			}
-			
-		};
+		Comparator<Student> s=(i,j)->  i.age<j.age?-1:1;
 		
 		list.add(new Student("Ram",18,"AIDS"));
 		list.add(new Student("Karan",20,"IT"));
@@ -32,7 +25,7 @@ public class Student {
 		list.add(new Student("Siva",21,"ECE"));
 		list.add(new Student("Athish",15,"CSE"));
 		
-		Collections.sort(list,com);
+		Collections.sort(list,s);
 		for(int i=0;i<list.size();i++)System.out.println(list.get(i).name+" "+list.get(i).age);
 	
 		
@@ -40,6 +33,15 @@ public class Student {
 		
 		
 	}
+
+//	public int compareTo(Student that) {
+//		// TODO Auto-generated method stub
+//	
+//			if(that.age>this.age) return -1;
+//			return 1;
+//		
+	
+//	}
 
 }
 
