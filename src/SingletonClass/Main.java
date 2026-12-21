@@ -1,6 +1,6 @@
 package SingletonClass;
 
-
+import java.util.Scanner;
 
 class singletond
 {
@@ -27,6 +27,8 @@ public class Main {
 	public static void main(String[] args)
 	{
 		singletond sg=singletond.createobj();
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
 	}
 
 }
