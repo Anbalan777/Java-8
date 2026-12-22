@@ -10,16 +10,18 @@ public class Filehandle {
 		try
 		
 		{
-			File f=new File("C:\\Users\\anbalan\\OneDrive\\Documents\\Top 100 Unicor in indai.txt");
-			FileWriter fw=new FileWriter("C:\\Users\\anbalan\\OneDrive\\Documents\\Top 100 Unicor in indai.txt");
-			fw.write("sdsds");
+			File f=new File("C:\\Users\\anbalan\\eclipse-workspace\\Java_8\\src\\FileHandling\\Data.txt");
+			FileWriter fw=new FileWriter(f);
+			fw.append("you are not ready for this\n");
+			fw.append("you are not ready for this");
+			fw.close();
+			
 			Scanner reader= new Scanner(f);
 			while(reader.hasNextLine())
 			{
 				System.out.println(reader.nextLine());
 				
 			}
-			
 		}
 		catch(Exception e)
 		{
